@@ -4,7 +4,8 @@
   "description": "🚚Popular VS Code extensions for react.js development.",
   "version": "0.0.4",
   "engines": {
-    "vscode": "^1.51.0"
+    "vscode": "^1.51.0",
+    "node": ">=18.0.0"
   },
   "categories": [
     "Extension Packs"
@@ -38,7 +39,10 @@
     "build": "vsce package",
     "lint": "eslint src --ext .ts,.tsx,.js,.jsx --fix",
     "test": "jest --coverage",
-    "type-check": "tsc --noEmit"
+    "type-check": "tsc --noEmit",
+    "lint:check": "eslint . --ext .ts,.tsx,.js,.jsx",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "extensionPack": [
     "dsznajder.es7-react-js-snippets",
@@ -51,5 +55,7 @@
     "christian-kohler.npm-intellisense",
     "visualstudioexptteam.vscodeintellicode",
     "esbenp.prettier-vscode"
-  ]
+  ],
+  "author": "wscats (https://github.com/wscats)",
+  "license": "MIT"
 }
